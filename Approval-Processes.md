@@ -51,42 +51,42 @@ We recommend that you use the Salesforce Wizard for creating approval processes,
     1. From Setup, type Approval in the Quick Find Box and click on Approval Processes in the left hand menu. (You can also click through Create > Workflow & Approval > Approval Processes in the left hand menu).
     1. Use the ‘Manage Approval Process For’ dropdown to select the object on which the approval process will be created. In this case, select either Funding Request or Disbursement. 
     1. Click on the ‘Create New Approval Process” and select ‘Use Standard Setup Wizard’. _(Note: You can click on ‘Use Jumpstart Wizard’ which is an abbreviated process, but then you will need to remember to review the rest of the approval steps and update as needed.)_
-{IMAGE}
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Approval%20Process%201.png)
         1. Step 1: Enter Name and Description (Click Next) 
-{IMAGE}
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Approval%20Process%202.png)
         1. Step 2: Specify Entry Criteria. 
 This tells the system what criteria the record must meet to be submitted for review and approval.
-{IMAGE}	
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Approval%20Process%203.png)
         1. Step 3: Specify Approver Field and Record Editability Properties
 In this step add any automated approvals that should occur. Also update the Editability of the record during approvals. (Note: you can leave the Next Automated User blank, if you prefer to determine all steps and approvers in the detailed set up later.)
-{IMAGE}
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Approval%20Process%204.png)
         1. Step 4: Select Notification Template
 Select the email template that will be used to notify approvers that an approval request has been assigned to them. This template will be used for all steps for the process.
-{IMAGE}
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Approval%20Process%205.png)
         If you would like to set up Approval in Chatter, please review [the article](https://help.salesforce.com/articleView?id=approvals_chatter.htm&type=5) “Let Users Respond to Approval Requests from Chatter.”
         1. Step 5: Approval Page Layout
 In this step, you select the layout of the Approval page. This is where you determine what approver will see when reviewing a record. Select appropriate fields.
 This is also where you select the security setting. Our recommendation is to leave as-is with the default settings. 
-{IMAGE}
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Approval%20Process%206.png)
         1. Step 6: Select Initial Submitters 
 In this step, you select what users are allowed to submit Funding Requests for Approval.  You will want to review your process written in the first step above to determine who should be able to submit Funding Requests for Approval.
-{IMAGE}
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Approval%20Process%207.png)
         1. Click Save. 
         1. Now you will need to make the choice if you would like to continue on with defining the specific approval Steps or if you want to return later to complete the set up. If you would like to continue select, “Yes, I’d like to create an approval step now.” and click Go.
 
 1. **Define Approval Steps**
 Approval steps are levels or steps in the approval process. For example, a Funding Request may always need to be approved by the Funding Program Manager and if the value of the Funding Request is over $25,000 the Funding Request also needs to be approved by the President of the Foundation. 
     1. Step 1: Enter Name and Description (Click next after each of these steps).
-{IMAGE}
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Approval%20Process%208.png)
     1. Step 2: Specify Step Criteria
 Enter the criteria to enter this Approval Step. The criteria determine what records will go through this step. By selecting “All records should enter this step,” every record submitted for approval will go through this step. If there are exceptions, then you should select the second option and enter the specific criteria.
-{IMAGE}
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Approval%20Process%209.png)
     1. Step 3: Assigning Step Approver
 This is where you will select who should be the approver for this step. If you set up a lookup to the user on the Funding Request above, this is where you would reference that field, by selecting Related User and the field that you created.
-{IMAGE}
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Approval%20Process%2010.png)
     1. Step 4: Add Actions
 Click Save and you have another decision to make - you can either add actions, like field updates and task creation when the record is approved or rejected, or you can go to the approver process and continue to add Approval Steps. 
-{IMAGE}
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Approval%20Process%2011.png)
 If you selected “No, I’ll do this later. Take me to the approval process detail page…” you will now have the option to add additional steps and actions as needed to build out your Approval Process. (Click on new buttons in appropriate related lists). 
-{IMAGE}
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Approval%20Process%2012.png)
     1. When you are ready, click on Activate at the top of the page to test and use this approval process.
