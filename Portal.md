@@ -8,7 +8,7 @@ The possible connection to a Salesforce Community played a large role in determi
 1. [Salesforce Customer Community](https://www.salesforce.com/products/community-cloud/overview/)
 1. Custom Website Integrations (e.g., [Drupal](https://www.drupal.org/project/salesforce); [Wordpress](https://wordpress.org/plugins/object-sync-for-salesforce/#installation))
 1. Survey Monkey [Apply](https://apply.surveymonkey.com/) or [Fluid Review](https://fluidreview.com/grant-management-software/)
-1. Review the full list of Application tools in the Applications page of this documentation; you may be able to make one of those work without the cost of a community.
+1. Review the full [list of recommended Application tools](https://github.com/emilymorse/OutboundFunds/wiki/Applications); you may be able to make one of those work without the cost of a community.
 
 **Considerations**
 1. Budget - each tool has a different pricing structure. Balance your needs with your budget.
