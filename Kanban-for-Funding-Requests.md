@@ -7,7 +7,7 @@ In the case of Outbound Funds, having a Kanban view can be very beneficial to se
 Creating a Kanban View starts with creating a list view or updating an existing list view. To create a new list view:
 1. Navigate to the tab in which you would like to create the view for - e.g. Funding Requests.
 1. Click the Settings wheel and select **New** from the dropdown.
-{IMAGE}
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Create%20a%20New%20Listview.png)
 1. Give the List View a Name.
     1. If you want all users to see the list view, select **All users can see this list view**.
     1. Click **Save**.
@@ -21,8 +21,8 @@ Creating a Kanban View starts with creating a list view or updating an existing 
 1. A popup will appear with two dropdowns - Summarize By and Group By.
     1. Summarize By - Totals a Number/Currency field on the Object - e.g. Requested Amount
     1. Group By - Columns within the Kanban the data will be sorted - e.g. Status
-{IMAGE}
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Kanban%20Settings.png)
 1. Click **Save** and the List View will look something like this:
-{IMAGE}
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Kanban.png)
 
 More information on configuring a Kanban list view can be found [here](https://help.salesforce.com/articleView?id=kanban_configuration.htm&type=5).
