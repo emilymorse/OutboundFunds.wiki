@@ -6,7 +6,7 @@ An Application object and external facing Application form is not a part of the 
 * [SurveyMonkey Apply](https://apply.surveymonkey.com/)
 * [Fluid Review by SurveyMonkey](https://fluidreview.com/grant-management-software/)
 * [EASY](https://github.com/SalesforceFoundation/EASY-Open-Source-Solution) Application Solution (open source from Salesforce.org; connects with a community)
-* Salesforce Community (see Portal page of documentation) 
+* Salesforce Community (see [Portal](https://github.com/emilymorse/OutboundFunds/wiki/Portal) documentation) 
 * Visualforce Pages
 
 **Considerations for Selecting a Tool**
