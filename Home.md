@@ -2,6 +2,7 @@
 The Outbound Funds (Core) managed package (and the NPSP Extension) has been designed to be a solid, expandable foundation for managing outbound grants, scholarships, internal programmatic funding requests… the possible use cases are truly endless!
 * [Use Cases](https://github.com/emilymorse/OutboundFunds/wiki/Use-Cases)
 * [Requirements Object](https://github.com/emilymorse/OutboundFunds/wiki/Requirements-Object)
+* [Funding Request Object](https://github.com/emilymorse/OutboundFunds/wiki/Funding-Request-Object)
 
 **Configuration**
 * [Quick Actions for Funding Requests](https://github.com/emilymorse/OutboundFunds/wiki/Quick-Actions-for-Funding-Requests)
