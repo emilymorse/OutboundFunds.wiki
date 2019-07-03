@@ -1,6 +1,6 @@
 **What is the Funding Request Object?**
 
-The Funding Request object tracks each of the individual requests for funds made from your various funding programs. **Important note about Funding Requests as of May 2019:** If you were an early adopter of the Outbound Funds package, the Funding Request object had a master-detail relationship with Funding Program when you installed it. However, various members of the community requested that this relationship be changed to a lookup to provide more flexibility.
+The Funding Request object tracks each of the individual requests for funds made from your various funding programs. **Important note about Funding Requests as of May 2019:** If you were an early adopter of the Outbound Funds package, the Funding Request object had a master-detail relationship with Funding Program when you installed it. However, various members of the community requested that this relationship be changed to a lookup to provide more flexibility. **This change was made generally available with package version 1.15 as of 7/11/2019.**
 
 Organizations who install Outbound Funds after this date will initially have a lookup relationship between Funding Request and Funding Program, but, **organizations who need to upgrade their package to this version should conduct the following steps to do so:**
 1. Export your data, specifically from Funding Program and Funding Request.
