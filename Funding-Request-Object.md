@@ -13,13 +13,16 @@ Organizations who install Outbound Funds after this date will initially have a l
         1. outfunds__Pending_Disbursement_Total__c
         1. outfunds__Disbursed_Total__c
         1. outfunds__Awarded_Total__c
-        1. If you have created any additional custom rollups on Funding Program from Funding Request exist, delete them. Note: Switch to classic to completely erase the fields.
+        1. If you have created any additional custom rollups on Funding Program from Funding Request exist, delete them. Note: Switch to classic to completely erase the fields per the screenshots.
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Hard%20Delete.png)
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Hard%20Delete%202.png)
    1. Delete any workflows or Process Builders that link Funding Program and Funding Request.
    1. If you are using the Single Related List component on a Funding Program Lightning Page to display Funding Requests, remove it from the Lightning Page Layouts that it is on. Note that you may need to remove other types of Lightning Components from your Lightning Page Layouts, if they specifically reference Funding Requests.
    1. Delete the following reports:
        1. Funding Program Analytics
        1. Awarded Requests by Year by Program
        1. Awarded Requests Sorted by Program Codes
+![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Folders.png)
     1. Delete any other reports that you may have created based on the Funding Programs with Funding Requests report type.
     1. Delete and completely erase the Master-Detail field named Funding_Program__c from Funding Request. Note: Switch to classic to completely erase the field.
 1. Install this package which contains the new FundingProgram__c Lookup field: https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004PqJI
