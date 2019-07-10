@@ -1,4 +1,4 @@
-The Outbound Funds (Core) managed package (and the NPSP Extension) has been designed to be a solid, expandable foundation for managing outbound grants, scholarships, internal programmatic funding requests… the possible use cases are truly endless!
+The Outbound Funds (Core) managed package (and the NPSP Extension - found here: https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000003PWyyAAG) has been designed to be a solid, expandable foundation for managing outbound grants, scholarships, internal programmatic funding requests… the possible use cases are truly endless!
 
 **Use Cases of the Outbound Funds package include:** 
 1. Competitive Grants - Organizations apply and are awarded funds based on an evaluative review process. This may include the need to have an application, review and approval process as well as track Requirements.
