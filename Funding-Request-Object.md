@@ -25,7 +25,7 @@ Organizations who install Outbound Funds after this date will initially have a l
 ![Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Folders.png)
     1. Delete any other reports that you may have created based on the Funding Programs with Funding Requests report type.
     1. Delete and completely erase the Master-Detail field named Funding_Program__c from Funding Request. Note: Switch to classic to completely erase the field.
-1. Install this package which contains the new FundingProgram__c Lookup field: https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004PqJI
+1. Install this package which contains the new FundingProgram__c Lookup field: https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004PqJIAA0
 1. Update the FundingProgram__c field on the Funding Request object with the value from the Funding_Program__c on the Funding Request from the export in step 1.
 1. Add Funding Request as a related list to the Funding Program Page Layout.
 1. Add FundingProgram__c lookup field and owner to any Funding Request Page Layout.
