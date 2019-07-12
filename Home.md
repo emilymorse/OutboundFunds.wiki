@@ -8,7 +8,7 @@ The Outbound Funds (Core) managed package (and the NPSP Extension) has been desi
 * [Quick Actions for Funding Requests](https://github.com/emilymorse/OutboundFunds/wiki/Quick-Actions-for-Funding-Requests)
 * [Kanban for Funding Requests](https://github.com/emilymorse/OutboundFunds/wiki/Kanban-for-Funding-Requests) 
 * [Path for Funding Requests](https://github.com/emilymorse/OutboundFunds/wiki/Path-for-Funding-Requests)
-* [Approval Processes](https://github.com/emilymorse/OutboundFunds/wiki/Approval-Processes)
+* [Approval Processes](https://github.com/SFDO-Community/OutboundFunds/wiki/Approval-Processes)
 * [Validation Rules](https://github.com/emilymorse/OutboundFunds/wiki/Validation-Rules)
 * [Other Suggested Automation](https://github.com/emilymorse/OutboundFunds/wiki/Other-Suggested-Automation)
 
