@@ -2,8 +2,11 @@ The Funding Requests Roles object enables you to track the people who are associ
 
 To create a Funding Request Contact:
 1. Go to your Funding Request record. Click New on the Funding Request Role related list.
+![Funding Request New Role Image](https://github.com/emilymorse/OutboundFunds/blob/master/images/Funding%20Request.png)
 1. Select your related contact from the Contact drop-down, or create a new contact as needed.
+![Funding Request Role 1](https://github.com/emilymorse/OutboundFunds/blob/master/images/Funding%20Request%20Role%201.png)
 1. Select their role, status, and whether or not they are the Primary Contact. Click Save.
+![Funding Request Role 2](https://github.com/emilymorse/OutboundFunds/blob/master/images/Funding%20Request%20Role%202.png)
 
 You may want to add some of the following customizations to the Funding Request Contact functionality:
 * Prevent Users from selecting more than one Primary Contact per Funding Request.
